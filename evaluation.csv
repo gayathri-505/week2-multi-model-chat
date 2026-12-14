@@ -1,0 +1,4 @@
+test_id,expected_behavior,actual_behavior
+T01,"Unknown provider and blank or oversized prompts are rejected.","Record after testing"
+T02,"Two separate histories remain isolated and capped at five turns.","Record after testing"
+T03,"A simulated provider failure is visible, and all credentials remain outside source.","Record after testing"
